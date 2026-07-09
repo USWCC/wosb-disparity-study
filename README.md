@@ -3,7 +3,7 @@
 This repository holds the public backing for the U.S. Women's Chamber of
 Commerce (USWCC) analysis of women-owned small business (WOSB) utilization in
 federal contracting, prepared as Exhibit A to USWCC's comments on the FAR
-Overhaul proposed rules (FAR Cases 2026-001, 2026-002, 2026-005, 2026-007).
+Overhaul proposed rules (FAR Cases 2026-005 and 2026-002).
 
 ## The claim, in one line
 
@@ -72,6 +72,12 @@ Every design choice cuts against finding disparity, not toward it:
   50 sex-classifiable firms are dropped as too noisy.
 - **Zero-availability cells are excluded** with that reason stated, rather than
   scored as an infinite ratio.
+
+On the ABS reference years used here (2022 and 2023), all 118 excluded four-digit
+availability cells were Census-suppressed (NA share). The zero-availability and
+50-firm guards, though part of the method and applied in `build_disparity.py`,
+removed no additional cells on this data; `abs_availability_screened.csv` records
+each cell's status in its `exclusion_reason` column.
 
 ## Contents
 
