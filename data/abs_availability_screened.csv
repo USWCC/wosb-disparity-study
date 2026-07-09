@@ -1,0 +1,557 @@
+abs_year,naics_4,naics_label,firms_total,firms_women,firms_male,firms_equally,firms_classifiable,women_share_of_availability,scorable,exclusion_reason
+2022,1131,Timber Tract Operations,410,54,251,73,378,0.1428571428571428,True,scorable
+2022,1132,Forest Nurseries and Gathering of Forest Products,169,,,,,,False,suppressed_NA
+2022,1133,Logging,7199,333,5667,1161,7161,0.0465018852115626,True,scorable
+2022,1141,Fishing,,133,1757,508,2398,0.055462885738115,True,scorable
+2022,1142,Hunting and Trapping,449,44,296,73,413,0.1065375302663438,True,scorable
+2022,1151,Support Activities for Crop Production,4269,335,2954,728,4017,0.083395568832462,True,scorable
+2022,1152,Support Activities for Animal Production,4075,1382,1651,884,3917,0.3528210365075312,True,scorable
+2022,1153,Support Activities for Forestry,1790,192,1302,233,1727,0.1111754487550665,True,scorable
+2022,2111,Oil and Gas Extraction,3800,408,2507,502,3417,0.1194029850746268,True,scorable
+2022,2121,Coal Mining,280,35,192,9,236,0.1483050847457627,True,scorable
+2022,2122,Metal ore mining,212,,106,21,,,False,suppressed_NA
+2022,2123,Nonmetallic Mineral Mining and Quarrying,2630,255,1913,262,2430,0.1049382716049382,True,scorable
+2022,2131,Support Activities for Mining,9131,731,6673,1335,8739,0.0836480146469847,True,scorable
+2022,2211,"Electric power generation, transmission and distribution",2416,160,1028,121,1309,0.1222307104660045,True,scorable
+2022,2212,Natural Gas Distribution,452,26,280,16,322,0.0807453416149068,True,scorable
+2022,2213,"Water, Sewage and Other Systems",4052,298,1653,307,2258,0.1319751992914083,True,scorable
+2022,2361,Residential Building Construction,197109,13269,159002,23524,195795,0.0677698613345591,True,scorable
+2022,2362,Nonresidential building construction,40585,4841,31239,3861,39941,0.1212037755689642,True,scorable
+2022,2371,Utility system construction,17537,2027,13051,2068,17146,0.1182199930012831,True,scorable
+2022,2372,Land Subdivision,3400,383,2408,405,3196,0.1198372966207759,True,scorable
+2022,2373,"Highway, Street, and Bridge Construction",8919,1619,6407,609,8635,0.187492762015055,True,scorable
+2022,2379,Other Heavy and Civil Engineering Construction,4334,471,3279,442,4192,0.1123568702290076,True,scorable
+2022,2381,"Foundation, structure, and building exterior contractors",99901,9120,79038,11135,99293,0.0918493750818285,True,scorable
+2022,2382,Building Equipment Contractors,190140,15674,152261,21059,188994,0.0829338497518439,True,scorable
+2022,2383,Building finishing contractors,120865,11376,96104,12987,120467,0.0944325001867731,True,scorable
+2022,2389,Other Specialty Trade Contractors,77981,8783,59581,9107,77471,0.1133714551251436,True,scorable
+2022,3111,Animal Food Manufacturing,1253,222,747,135,1104,0.2010869565217391,True,scorable
+2022,3112,Grain and Oilseed Milling,593,100,324,64,488,0.2049180327868852,True,scorable
+2022,3113,Sugar and Confectionery Product Manufacturing,1673,511,762,308,1581,0.323213156230234,True,scorable
+2022,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,1558,353,817,241,1411,0.2501771793054571,True,scorable
+2022,3115,Dairy Product Manufacturing,1170,261,545,218,1024,0.2548828125,True,scorable
+2022,3116,Animal Slaughtering and Processing,2918,320,1867,581,2768,0.1156069364161849,True,scorable
+2022,3117,Seafood Product Preparation and Packaging,348,41,243,25,309,0.1326860841423948,True,scorable
+2022,3118,Bakeries and Tortilla Manufacturing,10706,4070,4545,1853,10468,0.3888039740160489,True,scorable
+2022,3119,Other Food Manufacturing,4100,990,2244,500,3734,0.2651312265666845,True,scorable
+2022,3121,Beverage Manufacturing,10726,1323,6893,2128,10344,0.1279002320185615,True,scorable
+2022,3122,Tobacco Manufacturing,161,28,74,,,,False,suppressed_NA
+2022,3131,"Fiber, Yarn, and Thread Mills",198,42,102,26,170,0.2470588235294117,True,scorable
+2022,3132,Fabric Mills,672,111,378,56,545,0.2036697247706422,True,scorable
+2022,3133,Textile and Fabric Finishing and Fabric Coating Mills,557,126,317,55,498,0.253012048192771,True,scorable
+2022,3141,Textile Furnishings Mills,1194,508,474,178,1160,0.4379310344827586,True,scorable
+2022,3149,Other textile product mills,3635,1146,1762,637,3545,0.3232722143864598,True,scorable
+2022,3151,Apparel Knitting Mills,206,43,130,27,200,0.215,True,scorable
+2022,3152,Cut and Sew Apparel Manufacturing,3651,1499,1621,,,,False,suppressed_NA
+2022,3159,Apparel Accessories and Other Apparel Manufacturing,550,162,290,87,539,0.300556586270872,True,scorable
+2022,3161,Leather and Hide Tanning and Finishing,174,10,135,12,157,0.0636942675159235,True,scorable
+2022,3162,Footwear Manufacturing,153,29,91,21,141,0.2056737588652482,True,scorable
+2022,3169,Other Leather and Allied Product Manufacturing,701,143,427,115,685,0.2087591240875912,True,scorable
+2022,3211,Sawmills and Wood Preservation,2655,196,2083,283,2562,0.0765027322404371,True,scorable
+2022,3212,"Veneer, Plywood, and Engineered Wood Product Manufacturing",1023,83,717,123,923,0.0899241603466955,True,scorable
+2022,3219,Other wood product manufacturing,8196,718,6079,1154,7951,0.0903031065274808,True,scorable
+2022,3221,"Pulp, paper, and paperboard mills",170,9,78,,,,False,suppressed_NA
+2022,3222,Converted paper product manufacturing,2186,350,1363,207,1920,0.1822916666666666,True,scorable
+2022,3231,Printing and Related Support Activities,21036,4307,13374,2959,20640,0.208672480620155,True,scorable
+2022,3241,Petroleum and Coal Products Manufacturing,742,63,483,48,594,0.106060606060606,True,scorable
+2022,3251,Basic chemical manufacturing,1300,,703,59,,,False,suppressed_NA
+2022,3252,"Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",1195,105,791,73,969,0.1083591331269349,True,scorable
+2022,3253,"Pesticide, Fertilizer, and Other Agricultural Chemical Manufacturing",794,107,529,58,694,0.154178674351585,True,scorable
+2022,3254,Pharmaceutical and Medicine Manufacturing,2219,314,1292,202,1808,0.1736725663716814,True,scorable
+2022,3255,"Paint, Coating, and Adhesive Manufacturing",1258,174,798,118,1090,0.1596330275229358,True,scorable
+2022,3256,"Soap, Cleaning Compound, and Toilet Preparation Manufacturing",2302,757,1111,272,2140,0.3537383177570093,True,scorable
+2022,3259,Other chemical product and preparation manufacturing,1733,220,1126,144,1490,0.1476510067114094,True,scorable
+2022,3261,Plastics product manufacturing,7395,791,5056,820,6667,0.1186440677966101,True,scorable
+2022,3262,Rubber product manufacturing,1207,177,808,81,1066,0.1660412757973733,True,scorable
+2022,3271,Clay Product and Refractory Manufacturing,816,198,370,160,728,0.2719780219780219,True,scorable
+2022,3272,Glass and Glass Product Manufacturing,1445,236,931,190,1357,0.1739130434782608,True,scorable
+2022,3273,Cement and Concrete Product Manufacturing,3763,400,2786,400,3586,0.1115448968209704,True,scorable
+2022,3274,Lime and Gypsum Product Manufacturing,110,18,50,16,84,0.2142857142857142,True,scorable
+2022,3279,Other Nonmetallic Mineral Product Manufacturing,2810,300,1983,391,2674,0.1121914734480179,True,scorable
+2022,3311,Iron and Steel Mills and Ferroalloy Manufacturing,73,,31,,,,False,suppressed_NA
+2022,3312,Steel product manufacturing from purchased steel,490,31,304,,,,False,suppressed_NA
+2022,3313,Alumina and Aluminum Production and Processing,231,18,156,,,,False,suppressed_NA
+2022,3314,Nonferrous Metal (except Aluminum) Production and Processing,496,36,314,,,,False,suppressed_NA
+2022,3315,Foundries,1185,106,871,103,1080,0.0981481481481481,True,scorable
+2022,3321,Forging and Stamping,1731,210,1258,90,1558,0.134788189987163,True,scorable
+2022,3322,Cutlery and Handtool Manufacturing,844,100,551,126,777,0.1287001287001287,True,scorable
+2022,3323,Architectural and Structural Metals Manufacturing,13419,1523,9930,1494,12947,0.1176334285934965,True,scorable
+2022,3324,"Boiler, Tank, and Shipping Container Manufacturing",825,86,,70,,,False,suppressed_NA
+2022,3325,Hardware Manufacturing,532,65,381,,,,False,suppressed_NA
+2022,3326,Spring and Wire Product Manufacturing,840,92,615,48,755,0.1218543046357615,True,scorable
+2022,3327,"Machine Shops; Turned Product; and Screw, Nut, and Bolt Manufacturing",21378,2190,16237,2580,21007,0.1042509639643928,True,scorable
+2022,3328,"Coating, Engraving, Heat Treating, and Allied Activities",4331,,3113,393,,,False,suppressed_NA
+2022,3329,Other fabricated metal product manufacturing,5668,584,4181,513,5278,0.1106479727169382,True,scorable
+2022,3331,"Agriculture, Construction, and Mining Machinery Manufacturing",2452,207,1694,278,2179,0.0949977053694355,True,scorable
+2022,3332,Industrial Machinery Manufacturing,2218,214,1559,232,2005,0.1067331670822942,True,scorable
+2022,3333,Commercial and Service Industry Machinery Manufacturing,1414,180,964,115,1259,0.1429706115965051,True,scorable
+2022,3334,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing",1404,103,1043,115,1261,0.0816812053925456,True,scorable
+2022,3335,Metalworking Machinery Manufacturing,5634,526,4130,688,5344,0.0984281437125748,True,scorable
+2022,3336,"Engine, Turbine, and Power Transmission Equipment Manufacturing",649,55,443,50,548,0.1003649635036496,True,scorable
+2022,3339,Other General Purpose Machinery Manufacturing,5274,514,3795,467,4776,0.1076214405360134,True,scorable
+2022,3341,Computer and Peripheral Equipment Manufacturing,367,21,255,36,312,0.0673076923076923,True,scorable
+2022,3342,Communications Equipment Manufacturing,1053,109,687,90,886,0.1230248306997742,True,scorable
+2022,3343,Audio and Video Equipment Manufacturing,475,51,350,44,445,0.1146067415730337,True,scorable
+2022,3344,Semiconductor and Other Electronic Component Manufacturing,3480,438,2425,229,3092,0.1416558861578266,True,scorable
+2022,3345,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",4278,443,2815,406,3664,0.1209061135371179,True,scorable
+2022,3346,Manufacturing and Reproducing Magnetic and Optical Media,275,33,191,38,262,0.1259541984732824,True,scorable
+2022,3351,Electric Lighting Equipment Manufacturing,848,91,590,82,763,0.1192660550458715,True,scorable
+2022,3352,Household Appliance Manufacturing,249,42,166,11,219,0.1917808219178082,True,scorable
+2022,3353,Electrical Equipment Manufacturing,1613,165,1139,142,1446,0.1141078838174273,True,scorable
+2022,3359,Other electrical equipment and component manufacturing,1723,234,1159,121,1514,0.154557463672391,True,scorable
+2022,3361,Motor Vehicle Manufacturing,283,9,183,,,,False,suppressed_NA
+2022,3362,Motor Vehicle Body and Trailer Manufacturing,1863,189,1311,242,1742,0.1084959816303099,True,scorable
+2022,3363,Motor Vehicle Parts Manufacturing,3706,310,2501,369,3180,0.0974842767295597,True,scorable
+2022,3364,Aerospace Product and Parts Manufacturing,1236,163,775,105,1043,0.1562799616490891,True,scorable
+2022,3365,Railroad Rolling Stock Manufacturing,137,14,97,6,117,0.1196581196581196,True,scorable
+2022,3366,Ship and Boat Building,1184,76,904,115,1095,0.0694063926940639,True,scorable
+2022,3369,Other Transportation Equipment Manufacturing,854,,645,118,,,False,suppressed_NA
+2022,3371,Household and institutional furniture and kitchen cabinet manufacturing,9534,744,7169,1449,9362,0.0794701986754966,True,scorable
+2022,3372,Office Furniture (including Fixtures) Manufacturing,3249,332,2461,355,3148,0.1054637865311308,True,scorable
+2022,3379,Other furniture related product manufacturing,680,67,487,78,632,0.1060126582278481,True,scorable
+2022,3391,Medical Equipment and Supplies Manufacturing,7419,1008,4910,1175,7093,0.1421119413506273,True,scorable
+2022,3399,Other Miscellaneous Manufacturing,15396,2827,10162,2088,15077,0.1875041453870133,True,scorable
+2022,4231,Motor Vehicle and Motor Vehicle Parts and Supplies Merchant Wholesalers,14048,1398,10766,1445,13609,0.1027261371151443,True,scorable
+2022,4232,Furniture and Home Furnishing Merchant Wholesalers,10234,2304,6424,1137,9865,0.2335529650278763,True,scorable
+2022,4233,Lumber and Other Construction Materials Merchant Wholesalers,10142,1359,7255,1081,9695,0.1401753481175864,True,scorable
+2022,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,19004,2818,13480,1807,18105,0.1556476111571389,True,scorable
+2022,4235,Metal and Mineral (except Petroleum) Merchant Wholesalers,6439,830,,758,,,False,suppressed_NA
+2022,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,15126,2204,10511,1491,14206,0.1551457130789807,True,scorable
+2022,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",8555,1100,6112,961,8173,0.1345895020188425,True,scorable
+2022,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",34755,4411,25083,3888,33382,0.1321370798633994,True,scorable
+2022,4239,Miscellaneous Durable Goods Merchant Wholesalers,25151,4139,17244,3014,24397,0.1696520063942288,True,scorable
+2022,4241,Paper and Paper Product Merchant Wholesalers,5690,,3820,533,,,False,suppressed_NA
+2022,4242,Drugs and Druggists' Sundries Merchant Wholesalers,6812,1557,4097,753,6407,0.2430154518495395,True,scorable
+2022,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",11884,2570,7502,1580,11652,0.2205629934775146,True,scorable
+2022,4244,Grocery and Related Product Merchant Wholesalers,26261,3850,18371,3023,25244,0.1525114878783077,True,scorable
+2022,4245,Farm Product Raw Material Merchant Wholesalers,3385,274,2252,,,,False,suppressed_NA
+2022,4246,Chemical and Allied Products Merchant Wholesalers,7421,1240,4995,644,6879,0.1802587585404855,True,scorable
+2022,4247,Petroleum and Petroleum Products Merchant Wholesalers,3384,507,2342,277,3126,0.1621880998080614,True,scorable
+2022,4248,"Beer, Wine, and Distilled Alcoholic Beverage Merchant Wholesalers",3582,593,2368,426,3387,0.1750811927959846,True,scorable
+2022,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,20222,3207,13460,2667,19334,0.1658735905658425,True,scorable
+2022,4251,Wholesale Trade Agents and Brokers,31142,4390,22514,3865,30769,0.1426760700705255,True,scorable
+2022,4411,Automobile dealers,39491,2822,32190,3739,38751,0.0728239271244613,True,scorable
+2022,4412,Other motor vehicle dealers,11929,1034,8793,2038,11865,0.0871470712178676,True,scorable
+2022,4413,"Automotive Parts, Accessories, and Tire Retailers",27409,2791,20084,4311,27186,0.1026631354373574,True,scorable
+2022,4441,Building material and supplies dealers,34094,5144,22312,5945,33401,0.1540073650489506,True,scorable
+2022,4442,Lawn and Garden Equipment and Supplies Retailers,13770,1943,8544,2895,13382,0.1451950381108952,True,scorable
+2022,4451,Grocery and Convenience Retailers,71867,12850,47904,10442,71196,0.1804876678465082,True,scorable
+2022,4452,Specialty Food Retailers,19504,5127,10748,3377,19252,0.2663099937668813,True,scorable
+2022,4453,"Beer, Wine, and Liquor Retailers",30459,6271,19934,4094,30299,0.2069705270801016,True,scorable
+2022,4491,Furniture and Home Furnishings Retailers,33606,8548,18439,6277,33264,0.2569745069745069,True,scorable
+2022,4492,Electronics and Appliance Retailers,16720,2212,12224,2106,16542,0.1337202273002055,True,scorable
+2022,4551,Department Stores,39,8,16,,,,False,suppressed_NA
+2022,4552,"Warehouse Clubs, Supercenters, and Other General Merchandise Retailers",10267,2779,5667,1689,10135,0.2741983226443019,True,scorable
+2022,4561,Health and Personal Care Retailers,48377,13890,26443,7061,47394,0.2930750727940245,True,scorable
+2022,4571,Gasoline Stations,62990,8056,45342,8942,62340,0.1292268206608919,True,scorable
+2022,4572,Fuel Dealers,3935,456,2743,551,3750,0.1216,True,scorable
+2022,4581,Clothing and Clothing Accessories Retailers,40326,19807,14018,6103,39928,0.4960679222600681,True,scorable
+2022,4582,Shoe Retailers,5209,1194,3160,780,5134,0.2325671990650565,True,scorable
+2022,4583,"Jewelry, Luggage, and Leather Goods Retailers",15116,3858,8462,2691,15011,0.2570115248817534,True,scorable
+2022,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",30749,6359,18917,5136,30412,0.2090950940418256,True,scorable
+2022,4592,Book Retailers and News Dealers,4083,1323,1880,678,3881,0.3408915228034012,True,scorable
+2022,4593,Florists,11690,6325,3034,2318,11677,0.5416630983985613,True,scorable
+2022,4594,"Office Supplies, Stationery, and Gift Retailers",18884,8011,6733,3703,18447,0.4342711552013877,True,scorable
+2022,4595,Used Merchandise Retailers,14527,5021,5236,2493,12750,0.3938039215686274,True,scorable
+2022,4599,Other Miscellaneous Retailers,57439,14163,34434,8169,56766,0.2494979389070922,True,scorable
+2022,4811,Scheduled Air Transportation,608,56,446,29,531,0.1054613935969868,True,scorable
+2022,4812,Nonscheduled Air Transportation,1852,179,1346,169,1694,0.1056670602125147,True,scorable
+2022,4831,"Deep Sea, Coastal, and Great Lakes Water Transportation",732,112,470,,,,False,suppressed_NA
+2022,4832,Inland Water Transportation,506,42,366,57,465,0.0903225806451612,True,scorable
+2022,4841,General Freight Trucking,99655,11057,77132,10799,98988,0.1117004081302784,True,scorable
+2022,4842,Specialized freight trucking,50832,6107,36642,7375,50124,0.1218378421514643,True,scorable
+2022,4851,Urban Transit Systems,375,,169,,,,False,suppressed_NA
+2022,4852,Interurban and Rural Bus Transportation,409,58,251,27,336,0.1726190476190476,True,scorable
+2022,4853,Taxi and Limousine Service,6570,981,4927,593,6501,0.15089986155976,True,scorable
+2022,4854,School and Employee Bus Transportation,2635,523,1549,466,2538,0.2060677698975571,True,scorable
+2022,4855,Charter Bus Industry,1073,244,694,100,1038,0.2350674373795761,True,scorable
+2022,4859,Other Transit and Ground Passenger Transportation,4928,1117,2853,597,4567,0.2445806875410553,True,scorable
+2022,4861,Pipeline Transportation of Crude Oil,69,,30,3,,,False,suppressed_NA
+2022,4862,Pipeline Transportation of Natural Gas,149,7,83,,,,False,suppressed_NA
+2022,4869,Other pipeline transportation,80,,37,3,,,False,suppressed_NA
+2022,4871,"Scenic and Sightseeing Transportation, Land",607,110,353,106,569,0.1933216168717047,True,scorable
+2022,4872,"Scenic and Sightseeing Transportation, Water",2134,215,1494,380,2089,0.1029200574437529,True,scorable
+2022,4879,"Scenic and Sightseeing Transportation, Other",250,56,128,56,240,0.2333333333333333,True,scorable
+2022,4881,Support activities for air transportation,4364,388,3221,510,4119,0.0941976207817431,True,scorable
+2022,4882,Support Activities for Rail Transportation,533,70,383,12,465,0.1505376344086021,True,scorable
+2022,4883,Support Activities for Water Transportation,2014,121,1534,187,1842,0.0656894679695982,True,scorable
+2022,4884,Support Activities for Road Transportation,11937,1594,8765,1490,11849,0.1345261203477086,True,scorable
+2022,4885,Freight Transportation Arrangement,16727,3062,11324,1841,16227,0.188697849263573,True,scorable
+2022,4889,Other Support Activities for Transportation,1431,350,888,166,1404,0.2492877492877493,True,scorable
+2022,4921,Couriers and Express Delivery Services,6367,939,4599,782,6320,0.1485759493670886,True,scorable
+2022,4922,Local Messengers and Local Delivery,4652,625,3377,592,4594,0.1360470178493687,True,scorable
+2022,4931,Warehousing and Storage,9115,1023,5931,667,7621,0.1342343524471854,True,scorable
+2022,5121,Motion picture and video industries,22336,3841,14657,2885,21383,0.179628676986391,True,scorable
+2022,5122,Sound Recording Industries,3879,475,2843,446,3764,0.1261955366631243,True,scorable
+2022,5131,"Newspaper, Periodical, Book, and Directory Publishers",12876,3333,6504,1870,11707,0.2847014606645596,True,scorable
+2022,5132,Software Publishers,15902,1539,11886,1222,14647,0.105072711135386,True,scorable
+2022,5161,Radio and Television Broadcasting Stations,3028,404,1606,299,2309,0.1749675184062364,True,scorable
+2022,5162,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",4833,988,2779,521,4288,0.230410447761194,True,scorable
+2022,5171,Wired and Wireless Telecommunications (except Satellite),9560,1056,6940,787,8783,0.1202322668791984,True,scorable
+2022,5174,Satellite Telecommunications,268,47,130,63,240,0.1958333333333333,True,scorable
+2022,5178,All Other Telecommunications,1585,249,1100,155,1504,0.1655585106382978,True,scorable
+2022,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",11774,1502,8087,1019,10608,0.1415912518853695,True,scorable
+2022,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",2949,267,778,148,1193,0.2238055322715842,True,scorable
+2022,5221,Depository credit intermediation,9205,700,2609,,,,False,suppressed_NA
+2022,5222,Nondepository credit intermediation,13223,1910,8922,1410,12242,0.1560202581277569,True,scorable
+2022,5223,Activities related to credit intermediation,15381,2925,10410,1616,14951,0.1956390876864424,True,scorable
+2022,5231,Securities and commodity contracts intermediation and brokerage,9082,898,7183,,,,False,suppressed_NA
+2022,5232,Securities and Commodity Exchanges,9,,,,,,False,suppressed_NA
+2022,5239,Other financial investment activities,58248,7549,43942,4276,55767,0.1353667939821041,True,scorable
+2022,5241,Insurance Carriers,4372,639,2296,294,3229,0.1978940848559925,True,scorable
+2022,5242,"Agencies, brokerages, and other insurance related activities",127742,27756,86955,10869,125580,0.2210224558050645,True,scorable
+2022,5311,Lessors of Real Estate,100032,18561,54486,19415,92462,0.2007419264130129,True,scorable
+2022,5312,Offices of Real Estate Agents and Brokers,141755,57832,64450,18628,140910,0.4104179973032432,True,scorable
+2022,5313,Activities Related to Real Estate,87367,17562,54686,12374,84622,0.2075346836520054,True,scorable
+2022,5321,Automotive Equipment Rental and Leasing,3954,591,2746,525,3862,0.1530295183842568,True,scorable
+2022,5322,Consumer Goods Rental,8415,1700,5099,1448,8247,0.2061355644476779,True,scorable
+2022,5323,General Rental Centers,1946,253,1287,370,1910,0.1324607329842932,True,scorable
+2022,5324,Commercial and Industrial Machinery and Equipment Rental and Leasing,8599,1107,6150,926,8183,0.1352804594891849,True,scorable
+2022,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),2380,434,1403,262,2099,0.2067651262505955,True,scorable
+2022,5411,Legal Services,166375,35402,119986,8250,163638,0.2163433921216343,True,scorable
+2022,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",118107,44329,64777,7731,116837,0.3794089201194827,True,scorable
+2022,5413,"Architectural, Engineering, and Related Services",94379,11999,71865,8342,92206,0.1301325293364857,True,scorable
+2022,5414,Specialized design services,36131,17741,14520,3689,35950,0.493490959666203,True,scorable
+2022,5415,Computer Systems Design and Related Services,120305,18799,87020,11763,117582,0.1598799135922164,True,scorable
+2022,5416,"Management, Scientific, and Technical Consulting Services",200723,56194,118527,21311,196032,0.2866572804440091,True,scorable
+2022,5417,Scientific Research and Development Services,17595,3009,10102,1074,14185,0.2121254846669016,True,scorable
+2022,5418,"Advertising, Public Relations, and Related Services",33347,11033,18335,3244,32612,0.3383110511468171,True,scorable
+2022,5419,"Other Professional, Scientific, and Technical Services",60096,20852,30853,7182,58887,0.3541019240239781,True,scorable
+2022,5511,Management of Companies and Enterprises,25233,2138,12514,1768,16420,0.1302070645554202,True,scorable
+2022,5611,Office Administrative Services,33058,7247,18541,4847,30635,0.2365594907785213,True,scorable
+2022,5612,Facilities Support Services,2658,484,1610,200,2294,0.2109851787271142,True,scorable
+2022,5613,Employment Services,30424,10401,15795,3117,29313,0.3548255040425749,True,scorable
+2022,5614,Business Support Services,22920,7765,11143,2890,21798,0.3562253417744747,True,scorable
+2022,5615,Travel Arrangement and Reservation Services,12292,4825,4671,1725,11221,0.4299973264414936,True,scorable
+2022,5616,Investigation and Security Services,21137,3175,15193,2390,20758,0.1529530783312457,True,scorable
+2022,5617,Services to Buildings and Dwellings,208179,37198,142734,27259,207191,0.1795348253543831,True,scorable
+2022,5619,Other support services,17286,5001,7956,1707,14664,0.3410392798690671,True,scorable
+2022,5621,Waste Collection,8781,1110,6298,1202,8610,0.1289198606271777,True,scorable
+2022,5622,Waste Treatment and Disposal,1463,204,,147,,,False,suppressed_NA
+2022,5629,Remediation and other waste management services,10976,1690,7495,1486,10671,0.158373160903383,True,scorable
+2022,6111,Elementary and Secondary Schools,18795,1686,896,723,3305,0.5101361573373676,True,scorable
+2022,6112,Junior Colleges,409,,90,,,,False,suppressed_NA
+2022,6113,"Colleges, Universities, and Professional Schools",2451,190,366,28,584,0.3253424657534247,True,scorable
+2022,6114,Business Schools and Computer and Management Training,9802,3260,3996,963,8219,0.3966419272417569,True,scorable
+2022,6115,Technical and Trade Schools,6601,,2651,774,,,False,suppressed_NA
+2022,6116,Other Schools and Instruction,52964,20126,17962,7598,45686,0.4405288272118373,True,scorable
+2022,6117,Educational Support Services,9933,3582,2961,1061,7604,0.4710678590215676,True,scorable
+2022,6211,Offices of Physicians,145132,38223,95163,8110,141496,0.2701348448012665,True,scorable
+2022,6212,Offices of Dentists,118045,29563,80440,7123,117126,0.2524033946348377,True,scorable
+2022,6213,Offices of other health practitioners,159300,70160,72307,13711,156178,0.4492310056474023,True,scorable
+2022,6214,Outpatient Care Centers,25123,6783,10739,1505,19027,0.356493404109949,True,scorable
+2022,6215,Medical and Diagnostic Laboratories,9149,2287,5618,549,8454,0.2705228294298556,True,scorable
+2022,6216,Home Health Care Services,25372,11678,8835,3130,23643,0.4939305502685784,True,scorable
+2022,6219,Other ambulatory health care services,10543,2977,4557,885,8419,0.3536049412044186,True,scorable
+2022,6221,General Medical and Surgical Hospitals,1214,15,88,,,,False,suppressed_NA
+2022,6222,Psychiatric and Substance Abuse Hospitals,204,9,43,2,54,0.1666666666666666,True,scorable
+2022,6223,Specialty (except Psychiatric and Substance Abuse) Hospitals,270,,45,8,,,False,suppressed_NA
+2022,6231,Nursing Care Facilities (Skilled Nursing Facilities),10376,1572,5757,949,8278,0.1899009422565837,True,scorable
+2022,6232,"Residential intellectual and developmental disability, mental health, and substance abuse facilities",11014,2972,2632,1310,6914,0.429852473242696,True,scorable
+2022,6233,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,17610,5673,5927,3510,15110,0.3754467240238253,True,scorable
+2022,6239,Other Residential Care Facilities,3634,921,696,337,1954,0.4713408393039918,True,scorable
+2022,6241,Individual and Family Services,65080,22276,12116,4226,38618,0.5768294577658087,True,scorable
+2022,6242,"Community Food and Housing, and Emergency and Other Relief Services",10509,196,156,,,,False,suppressed_NA
+2022,6243,Vocational Rehabilitation Services,3828,582,446,205,1233,0.4720194647201946,True,scorable
+2022,6244,Child Care Services,59364,33833,6207,8934,48974,0.690835953771389,True,scorable
+2022,7111,Performing arts companies,9002,922,3472,625,5019,0.1837019326559075,True,scorable
+2022,7112,Spectator Sports,3757,557,2542,393,3492,0.1595074455899198,True,scorable
+2022,7113,"Promoters of Performing Arts, Sports, and Similar Events",7330,1113,2965,477,4555,0.2443468715697036,True,scorable
+2022,7114,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",4484,1433,2626,,,,False,suppressed_NA
+2022,7115,"Independent Artists, Writers, and Performers",36757,12270,20224,3904,36398,0.3371064344194736,True,scorable
+2022,7121,"Museums, Historical Sites, and Similar Institutions",6822,224,381,158,763,0.2935779816513761,True,scorable
+2022,7131,Amusement parks and arcades,3316,563,2070,576,3209,0.1754440635712059,True,scorable
+2022,7132,Gambling Industries,1933,349,1166,170,1685,0.2071216617210682,True,scorable
+2022,7139,Other Amusement and Recreation Industries,65223,11460,32179,9929,53568,0.2139336917562724,True,scorable
+2022,7211,Traveler Accommodation,48091,6555,29488,10168,46211,0.1418493432299669,True,scorable
+2022,7212,RV (Recreational Vehicle) Parks and Recreational Camps,6504,872,2677,1604,5153,0.1692218125363865,True,scorable
+2022,7213,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",1430,181,206,,,,False,suppressed_NA
+2022,7223,Special food services,24277,7850,12291,3781,23922,0.328149820249143,True,scorable
+2022,7224,Drinking Places (Alcoholic Beverages),38304,8337,24015,5271,37623,0.2215931743880073,True,scorable
+2022,7225,Restaurants and Other Eating Places,435156,102149,258263,69673,430085,0.2375088645267795,True,scorable
+2022,8111,Automotive repair and maintenance,142619,11403,109148,21381,141932,0.0803412901953048,True,scorable
+2022,8112,Electronic and Precision Equipment Repair and Maintenance,11019,1221,8624,993,10838,0.1126591622070492,True,scorable
+2022,8113,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,21378,1787,16287,2973,21047,0.0849052121442485,True,scorable
+2022,8114,Personal and Household Goods Repair and Maintenance,20912,2636,15178,2972,20786,0.1268161262388145,True,scorable
+2022,8121,Personal care services,133133,80152,35918,16804,132874,0.6032180863073288,True,scorable
+2022,8122,Death Care Services,13535,1636,7758,2017,11411,0.1433704320392603,True,scorable
+2022,8123,Drycleaning and Laundry Services,25028,5777,13442,5595,24814,0.2328121221890868,True,scorable
+2022,8129,Other personal services,45673,22084,15785,6332,44201,0.4996267052781611,True,scorable
+2023,1131,Timber Tract Operations,485,,383,,,,False,suppressed_NA
+2023,1132,Forest Nurseries and Gathering of Forest Products,189,,,,,,False,suppressed_NA
+2023,1133,Logging,7189,,5742,920,,,False,suppressed_NA
+2023,1141,Fishing,2125,,1566,,,,False,suppressed_NA
+2023,1142,Hunting and Trapping,348,6,,,,,False,suppressed_NA
+2023,1151,Support Activities for Crop Production,4669,378,3149,734,4261,0.0887115700539779,True,scorable
+2023,1152,Support Activities for Animal Production,,1443,1872,771,4086,0.3531571218795888,True,scorable
+2023,1153,Support Activities for Forestry,,,,233,,,False,suppressed_NA
+2023,2111,Oil and Gas Extraction,3888,720,2453,481,3654,0.1970443349753694,True,scorable
+2023,2121,Coal Mining,219,,120,11,,,False,suppressed_NA
+2023,2122,Metal ore mining,272,,165,23,,,False,suppressed_NA
+2023,2123,Nonmetallic Mineral Mining and Quarrying,2926,437,1896,286,2619,0.1668575792287132,True,scorable
+2023,2131,Support Activities for Mining,9464,,6935,1276,,,False,suppressed_NA
+2023,2211,"Electric power generation, transmission and distribution",2342,153,953,64,1170,0.1307692307692307,True,scorable
+2023,2212,Natural Gas Distribution,546,,316,10,,,False,suppressed_NA
+2023,2213,"Water, Sewage and Other Systems",4023,317,1607,296,2220,0.1427927927927928,True,scorable
+2023,2361,Residential Building Construction,200536,13517,161968,23541,199026,0.067915749701044,True,scorable
+2023,2362,Nonresidential building construction,40300,4437,31635,3527,39599,0.1120482840475769,True,scorable
+2023,2371,Utility system construction,17563,1820,13506,1725,17051,0.1067386077062928,True,scorable
+2023,2372,Land Subdivision,3279,328,2300,,,,False,suppressed_NA
+2023,2373,"Highway, Street, and Bridge Construction",8118,1405,5783,533,7721,0.1819712472477658,True,scorable
+2023,2379,Other Heavy and Civil Engineering Construction,3585,,2438,482,,,False,suppressed_NA
+2023,2381,"Foundation, structure, and building exterior contractors",104099,9100,83593,10703,103396,0.0880111416302371,True,scorable
+2023,2382,Building Equipment Contractors,195747,15879,157121,21088,194088,0.0818134042290095,True,scorable
+2023,2383,Building finishing contractors,120715,10823,96966,12518,120307,0.0899615151238082,True,scorable
+2023,2389,Other Specialty Trade Contractors,81243,9716,62191,8859,80766,0.1202981452591437,True,scorable
+2023,3111,Animal Food Manufacturing,1187,271,624,82,977,0.2773797338792221,True,scorable
+2023,3112,Grain and Oilseed Milling,416,88,,80,,,False,suppressed_NA
+2023,3113,Sugar and Confectionery Product Manufacturing,1575,556,642,,,,False,suppressed_NA
+2023,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,1452,202,866,280,1348,0.1498516320474777,True,scorable
+2023,3115,Dairy Product Manufacturing,1221,203,722,,,,False,suppressed_NA
+2023,3116,Animal Slaughtering and Processing,2986,322,1981,560,2863,0.1124694376528117,True,scorable
+2023,3117,Seafood Product Preparation and Packaging,436,,251,,,,False,suppressed_NA
+2023,3118,Bakeries and Tortilla Manufacturing,12408,4460,5530,2139,12129,0.3677137439195317,True,scorable
+2023,3119,Other Food Manufacturing,3965,928,1987,536,3451,0.2689075630252101,True,scorable
+2023,3121,Beverage Manufacturing,11180,1543,7182,2086,10811,0.1427250023124595,True,scorable
+2023,3122,Tobacco Manufacturing,75,18,33,,,,False,suppressed_NA
+2023,3131,"Fiber, Yarn, and Thread Mills",129,,45,12,,,False,suppressed_NA
+2023,3132,Fabric Mills,522,110,276,38,424,0.2594339622641509,True,scorable
+2023,3133,Textile and Fabric Finishing and Fabric Coating Mills,905,161,545,,,,False,suppressed_NA
+2023,3141,Textile Furnishings Mills,1189,588,415,164,1167,0.5038560411311054,True,scorable
+2023,3149,Other textile product mills,3556,1132,1784,522,3438,0.329261198371146,True,scorable
+2023,3151,Apparel Knitting Mills,217,6,177,,,,False,suppressed_NA
+2023,3152,Cut and Sew Apparel Manufacturing,3464,1357,1748,311,3416,0.397248243559719,True,scorable
+2023,3159,Apparel Accessories and Other Apparel Manufacturing,587,183,286,110,579,0.3160621761658031,True,scorable
+2023,3161,Leather and Hide Tanning and Finishing,98,8,78,,,,False,suppressed_NA
+2023,3162,Footwear Manufacturing,99,,33,15,,,False,suppressed_NA
+2023,3169,Other Leather and Allied Product Manufacturing,624,93,402,116,611,0.1522094926350245,True,scorable
+2023,3211,Sawmills and Wood Preservation,2569,237,1765,432,2434,0.0973705834018077,True,scorable
+2023,3212,"Veneer, Plywood, and Engineered Wood Product Manufacturing",803,,622,36,,,False,suppressed_NA
+2023,3219,Other wood product manufacturing,8135,1033,6113,798,7944,0.1300352467270896,True,scorable
+2023,3221,"Pulp, paper, and paperboard mills",225,,158,4,,,False,suppressed_NA
+2023,3222,Converted paper product manufacturing,2394,347,1403,,,,False,suppressed_NA
+2023,3231,Printing and Related Support Activities,20634,4332,13072,2820,20224,0.2142009493670886,True,scorable
+2023,3241,Petroleum and Coal Products Manufacturing,503,46,291,56,393,0.1170483460559796,True,scorable
+2023,3251,Basic chemical manufacturing,1162,75,699,65,839,0.0893921334922526,True,scorable
+2023,3252,"Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",1123,202,639,70,911,0.2217343578485181,True,scorable
+2023,3253,"Pesticide, Fertilizer, and Other Agricultural Chemical Manufacturing",560,45,344,,,,False,suppressed_NA
+2023,3254,Pharmaceutical and Medicine Manufacturing,2075,256,1196,262,1714,0.1493582263710618,True,scorable
+2023,3255,"Paint, Coating, and Adhesive Manufacturing",1266,111,950,85,1146,0.0968586387434555,True,scorable
+2023,3256,"Soap, Cleaning Compound, and Toilet Preparation Manufacturing",2309,,1145,252,,,False,suppressed_NA
+2023,3259,Other chemical product and preparation manufacturing,1520,235,972,98,1305,0.1800766283524904,True,scorable
+2023,3261,Plastics product manufacturing,6958,720,4857,798,6375,0.1129411764705882,True,scorable
+2023,3262,Rubber product manufacturing,1065,109,728,114,951,0.1146161934805467,True,scorable
+2023,3271,Clay Product and Refractory Manufacturing,761,282,286,144,712,0.3960674157303371,True,scorable
+2023,3272,Glass and Glass Product Manufacturing,1135,178,754,125,1057,0.1684011352885525,True,scorable
+2023,3273,Cement and Concrete Product Manufacturing,4142,481,3128,403,4012,0.1198903290129611,True,scorable
+2023,3274,Lime and Gypsum Product Manufacturing,70,19,27,7,53,0.3584905660377358,True,scorable
+2023,3279,Other Nonmetallic Mineral Product Manufacturing,2563,297,1733,440,2470,0.120242914979757,True,scorable
+2023,3311,Iron and Steel Mills and Ferroalloy Manufacturing,176,16,107,14,137,0.1167883211678832,True,scorable
+2023,3312,Steel product manufacturing from purchased steel,531,52,325,22,399,0.1303258145363408,True,scorable
+2023,3313,Alumina and Aluminum Production and Processing,303,13,208,10,231,0.0562770562770562,True,scorable
+2023,3314,Nonferrous Metal (except Aluminum) Production and Processing,439,34,290,25,349,0.0974212034383954,True,scorable
+2023,3315,Foundries,1096,119,692,137,948,0.1255274261603375,True,scorable
+2023,3321,Forging and Stamping,1699,,1049,,,,False,suppressed_NA
+2023,3322,Cutlery and Handtool Manufacturing,750,96,469,,,,False,suppressed_NA
+2023,3323,Architectural and Structural Metals Manufacturing,13483,1486,10453,1167,13106,0.1133831832748359,True,scorable
+2023,3324,"Boiler, Tank, and Shipping Container Manufacturing",782,137,508,40,685,0.2,True,scorable
+2023,3325,Hardware Manufacturing,552,,324,,,,False,suppressed_NA
+2023,3326,Spring and Wire Product Manufacturing,701,42,533,78,653,0.0643185298621745,True,scorable
+2023,3327,"Machine Shops; Turned Product; and Screw, Nut, and Bolt Manufacturing",22033,2567,16124,2832,21523,0.1192677600706221,True,scorable
+2023,3328,"Coating, Engraving, Heat Treating, and Allied Activities",4684,714,3284,524,4522,0.1578947368421052,True,scorable
+2023,3329,Other fabricated metal product manufacturing,4295,354,3047,588,3989,0.0887440461268488,True,scorable
+2023,3331,"Agriculture, Construction, and Mining Machinery Manufacturing",2615,204,1848,284,2336,0.0873287671232876,True,scorable
+2023,3332,Industrial Machinery Manufacturing,2484,279,1779,,,,False,suppressed_NA
+2023,3333,Commercial and Service Industry Machinery Manufacturing,1139,,717,88,,,False,suppressed_NA
+2023,3334,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing",1452,178,1054,114,1346,0.1322436849925705,True,scorable
+2023,3335,Metalworking Machinery Manufacturing,5603,541,4123,698,5362,0.1008951883625512,True,scorable
+2023,3336,"Engine, Turbine, and Power Transmission Equipment Manufacturing",573,80,323,85,488,0.1639344262295081,True,scorable
+2023,3339,Other General Purpose Machinery Manufacturing,4040,441,2984,221,3646,0.1209544706527701,True,scorable
+2023,3341,Computer and Peripheral Equipment Manufacturing,452,30,316,53,399,0.075187969924812,True,scorable
+2023,3342,Communications Equipment Manufacturing,1079,152,695,102,949,0.1601685985247629,True,scorable
+2023,3343,Audio and Video Equipment Manufacturing,489,22,381,30,433,0.0508083140877598,True,scorable
+2023,3344,Semiconductor and Other Electronic Component Manufacturing,3070,384,2120,204,2708,0.1418020679468242,True,scorable
+2023,3345,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",4221,429,2915,360,3704,0.1158207343412527,True,scorable
+2023,3346,Manufacturing and Reproducing Magnetic and Optical Media,262,16,216,17,249,0.0642570281124498,True,scorable
+2023,3351,Electric Lighting Equipment Manufacturing,870,100,623,53,776,0.1288659793814432,True,scorable
+2023,3352,Household Appliance Manufacturing,312,56,220,9,285,0.1964912280701754,True,scorable
+2023,3353,Electrical Equipment Manufacturing,1513,155,1109,125,1389,0.1115910727141828,True,scorable
+2023,3359,Other electrical equipment and component manufacturing,1728,281,1128,95,1504,0.1868351063829787,True,scorable
+2023,3361,Motor Vehicle Manufacturing,178,4,118,,,,False,suppressed_NA
+2023,3362,Motor Vehicle Body and Trailer Manufacturing,1697,203,1128,270,1601,0.1267957526545909,True,scorable
+2023,3363,Motor Vehicle Parts Manufacturing,3545,320,2516,292,3128,0.1023017902813299,True,scorable
+2023,3364,Aerospace Product and Parts Manufacturing,1288,159,794,118,1071,0.1484593837535014,True,scorable
+2023,3365,Railroad Rolling Stock Manufacturing,117,10,86,,,,False,suppressed_NA
+2023,3366,Ship and Boat Building,1212,50,929,129,1108,0.0451263537906137,True,scorable
+2023,3369,Other Transportation Equipment Manufacturing,787,,610,105,,,False,suppressed_NA
+2023,3371,Household and institutional furniture and kitchen cabinet manufacturing,9313,718,6997,1457,9172,0.0782817269952027,True,scorable
+2023,3372,Office Furniture (including Fixtures) Manufacturing,3595,421,2628,409,3458,0.1217466743782533,True,scorable
+2023,3379,Other furniture related product manufacturing,600,91,441,35,567,0.1604938271604938,True,scorable
+2023,3391,Medical Equipment and Supplies Manufacturing,7662,1205,4936,1266,7407,0.1626839476171189,True,scorable
+2023,3399,Other Miscellaneous Manufacturing,14187,2955,9117,1838,13910,0.2124370956146657,True,scorable
+2023,4231,Motor Vehicle and Motor Vehicle Parts and Supplies Merchant Wholesalers,13249,,10489,1077,,,False,suppressed_NA
+2023,4232,Furniture and Home Furnishing Merchant Wholesalers,10652,,6741,1469,,,False,suppressed_NA
+2023,4233,Lumber and Other Construction Materials Merchant Wholesalers,10720,1318,7713,1377,10408,0.1266333589546502,True,scorable
+2023,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,20287,3077,14364,1872,19313,0.1593227359809454,True,scorable
+2023,4235,Metal and Mineral (except Petroleum) Merchant Wholesalers,6222,723,4502,601,5826,0.1240988671472708,True,scorable
+2023,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,17584,1734,13060,1857,16651,0.1041378896162392,True,scorable
+2023,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",9689,1584,6525,1317,9426,0.1680458306810948,True,scorable
+2023,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",35554,4631,25330,4243,34204,0.1353935212255876,True,scorable
+2023,4239,Miscellaneous Durable Goods Merchant Wholesalers,28456,4143,19827,3881,27851,0.1487558795016337,True,scorable
+2023,4241,Paper and Paper Product Merchant Wholesalers,6399,1124,4236,913,6273,0.1791806153355651,True,scorable
+2023,4242,Drugs and Druggists' Sundries Merchant Wholesalers,7189,,4017,1107,,,False,suppressed_NA
+2023,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",11663,,7188,1430,,,False,suppressed_NA
+2023,4244,Grocery and Related Product Merchant Wholesalers,28742,4015,20686,3141,27842,0.1442065943538538,True,scorable
+2023,4245,Farm Product Raw Material Merchant Wholesalers,2804,198,,286,,,False,suppressed_NA
+2023,4246,Chemical and Allied Products Merchant Wholesalers,7579,1162,5423,,,,False,suppressed_NA
+2023,4247,Petroleum and Petroleum Products Merchant Wholesalers,3339,453,2228,352,3033,0.1493570722057369,True,scorable
+2023,4248,"Beer, Wine, and Distilled Alcoholic Beverage Merchant Wholesalers",4233,,3089,,,,False,suppressed_NA
+2023,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,22820,4533,14460,3233,22226,0.2039503284441645,True,scorable
+2023,4251,Wholesale Trade Agents and Brokers,29336,4260,21635,3209,29104,0.1463716327652556,True,scorable
+2023,4411,Automobile dealers,38785,3381,31180,3342,37903,0.0892013824763211,True,scorable
+2023,4412,Other motor vehicle dealers,12523,1146,9099,2074,12319,0.0930270314148875,True,scorable
+2023,4413,"Automotive Parts, Accessories, and Tire Retailers",26092,2648,19413,3784,25845,0.1024569549235829,True,scorable
+2023,4441,Building material and supplies dealers,31626,5510,20239,5425,31174,0.1767498556489382,True,scorable
+2023,4442,Lawn and Garden Equipment and Supplies Retailers,12549,2079,7986,2142,12207,0.1703121159990169,True,scorable
+2023,4451,Grocery and Convenience Retailers,72756,14674,47830,9791,72295,0.2029739262742928,True,scorable
+2023,4452,Specialty Food Retailers,18638,5182,9628,3436,18246,0.2840074536884797,True,scorable
+2023,4453,"Beer, Wine, and Liquor Retailers",31791,7118,19332,5124,31574,0.2254386520554887,True,scorable
+2023,4491,Furniture and Home Furnishings Retailers,31226,8601,16587,5851,31039,0.2771029994523019,True,scorable
+2023,4492,Electronics and Appliance Retailers,15161,1982,11020,1918,14920,0.1328418230563002,True,scorable
+2023,4551,Department Stores,41,,,,,,False,suppressed_NA
+2023,4552,"Warehouse Clubs, Supercenters, and Other General Merchandise Retailers",9653,2807,5329,1390,9526,0.2946672265378963,True,scorable
+2023,4561,Health and Personal Care Retailers,44141,13605,23895,5900,43400,0.313479262672811,True,scorable
+2023,4571,Gasoline Stations,59515,8228,42243,8492,58963,0.1395451384766718,True,scorable
+2023,4572,Fuel Dealers,2866,316,1969,514,2799,0.1128974633797784,True,scorable
+2023,4581,Clothing and Clothing Accessories Retailers,39232,19118,14192,5551,38861,0.4919585188234991,True,scorable
+2023,4582,Shoe Retailers,4639,860,2723,985,4568,0.1882661996497373,True,scorable
+2023,4583,"Jewelry, Luggage, and Leather Goods Retailers",15209,4118,8331,2711,15160,0.2716358839050132,True,scorable
+2023,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",29633,6475,17591,5379,29445,0.2199015112922397,True,scorable
+2023,4592,Book Retailers and News Dealers,3262,1196,1282,,,,False,suppressed_NA
+2023,4593,Florists,11034,6576,2678,1768,11022,0.5966249319542732,True,scorable
+2023,4594,"Office Supplies, Stationery, and Gift Retailers",16913,8216,5342,3012,16570,0.4958358479179239,True,scorable
+2023,4595,Used Merchandise Retailers,14221,4873,4804,2736,12413,0.3925723032304841,True,scorable
+2023,4599,Other Miscellaneous Retailers,58363,13313,36626,7796,57735,0.2305880315233394,True,scorable
+2023,4811,Scheduled Air Transportation,414,7,324,,,,False,suppressed_NA
+2023,4812,Nonscheduled Air Transportation,2089,,1417,278,,,False,suppressed_NA
+2023,4831,"Deep Sea, Coastal, and Great Lakes Water Transportation",1024,95,713,,,,False,suppressed_NA
+2023,4832,Inland Water Transportation,569,61,355,103,519,0.117533718689788,True,scorable
+2023,4841,General Freight Trucking,97988,10828,76481,10026,97335,0.1112446704679714,True,scorable
+2023,4842,Specialized freight trucking,45996,5906,33511,6179,45596,0.1295289060443898,True,scorable
+2023,4851,Urban Transit Systems,448,,266,,,,False,suppressed_NA
+2023,4852,Interurban and Rural Bus Transportation,143,,64,,,,False,suppressed_NA
+2023,4853,Taxi and Limousine Service,7106,893,5401,,,,False,suppressed_NA
+2023,4854,School and Employee Bus Transportation,2276,455,1352,376,2183,0.2084287677508016,True,scorable
+2023,4855,Charter Bus Industry,850,267,491,,,,False,suppressed_NA
+2023,4859,Other Transit and Ground Passenger Transportation,5817,1049,3414,988,5451,0.192441753806641,True,scorable
+2023,4861,Pipeline Transportation of Crude Oil,64,,36,,,,False,suppressed_NA
+2023,4862,Pipeline Transportation of Natural Gas,43,,10,,,,False,suppressed_NA
+2023,4869,Other pipeline transportation,34,,6,,,,False,suppressed_NA
+2023,4871,"Scenic and Sightseeing Transportation, Land",690,,,,,,False,suppressed_NA
+2023,4872,"Scenic and Sightseeing Transportation, Water",2161,,1449,,,,False,suppressed_NA
+2023,4879,"Scenic and Sightseeing Transportation, Other",230,,172,,,,False,suppressed_NA
+2023,4881,Support activities for air transportation,5086,526,3599,709,4834,0.1088125775755068,True,scorable
+2023,4882,Support Activities for Rail Transportation,410,,299,17,,,False,suppressed_NA
+2023,4883,Support Activities for Water Transportation,1973,127,1584,182,1893,0.0670892762810353,True,scorable
+2023,4884,Support Activities for Road Transportation,13310,1852,9348,1909,13109,0.1412769852772904,True,scorable
+2023,4885,Freight Transportation Arrangement,15463,2716,10378,1903,14997,0.1811028872441155,True,scorable
+2023,4889,Other Support Activities for Transportation,2131,,1570,332,,,False,suppressed_NA
+2023,4921,Couriers and Express Delivery Services,6427,957,4635,785,6377,0.1500705660969107,True,scorable
+2023,4922,Local Messengers and Local Delivery,4962,,3679,636,,,False,suppressed_NA
+2023,4931,Warehousing and Storage,10347,1396,6413,942,8751,0.1595246257570563,True,scorable
+2023,5121,Motion picture and video industries,22379,4296,14278,2809,21383,0.200907262778843,True,scorable
+2023,5122,Sound Recording Industries,3772,688,2560,383,3631,0.1894794822362985,True,scorable
+2023,5131,"Newspaper, Periodical, Book, and Directory Publishers",11216,2840,5460,1767,10067,0.282109863911791,True,scorable
+2023,5132,Software Publishers,12673,1041,9529,1119,11689,0.0890580888014372,True,scorable
+2023,5161,Radio and Television Broadcasting Stations,3393,485,1880,320,2685,0.180633147113594,True,scorable
+2023,5162,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",3988,1111,1987,407,3505,0.3169757489300998,True,scorable
+2023,5171,Wired and Wireless Telecommunications (except Satellite),8100,890,5843,615,7348,0.1211213935764834,True,scorable
+2023,5174,Satellite Telecommunications,657,,352,64,,,False,suppressed_NA
+2023,5178,All Other Telecommunications,1420,133,1173,68,1374,0.0967976710334788,True,scorable
+2023,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",11424,,7839,681,,,False,suppressed_NA
+2023,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",2857,322,656,98,1076,0.2992565055762082,True,scorable
+2023,5221,Depository credit intermediation,9307,930,2763,,,,False,suppressed_NA
+2023,5222,Nondepository credit intermediation,12843,1734,9041,910,11685,0.148395378690629,True,scorable
+2023,5223,Activities related to credit intermediation,15181,2962,10176,,,,False,suppressed_NA
+2023,5231,Securities and commodity contracts intermediation and brokerage,7042,,5281,611,,,False,suppressed_NA
+2023,5232,Securities and Commodity Exchanges,11,,8,,,,False,suppressed_NA
+2023,5239,Other financial investment activities,57854,8230,43527,4247,56004,0.1469537890150703,True,scorable
+2023,5241,Insurance Carriers,5622,1233,3062,376,4671,0.2639691714836223,True,scorable
+2023,5242,"Agencies, brokerages, and other insurance related activities",123480,28183,82736,10717,121636,0.2316994968594823,True,scorable
+2023,5311,Lessors of Real Estate,95198,17280,50954,19584,87818,0.1967705937279373,True,scorable
+2023,5312,Offices of Real Estate Agents and Brokers,145902,57822,67298,19598,144718,0.3995494686217333,True,scorable
+2023,5313,Activities Related to Real Estate,85092,18527,49978,14025,82530,0.2244880649460802,True,scorable
+2023,5321,Automotive Equipment Rental and Leasing,4150,638,,440,,,False,suppressed_NA
+2023,5322,Consumer Goods Rental,9375,,5140,1896,,,False,suppressed_NA
+2023,5323,General Rental Centers,2094,438,1423,,,,False,suppressed_NA
+2023,5324,Commercial and Industrial Machinery and Equipment Rental and Leasing,8713,858,6358,1063,8279,0.1036357047952651,True,scorable
+2023,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),2596,441,1561,229,2231,0.1976692066337965,True,scorable
+2023,5411,Legal Services,164658,36708,116300,8724,161732,0.2269680706353721,True,scorable
+2023,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",116074,44702,61704,8413,114819,0.3893258084463373,True,scorable
+2023,5413,"Architectural, Engineering, and Related Services",93178,12060,71155,8030,91245,0.1321716258425119,True,scorable
+2023,5414,Specialized design services,33459,16267,13454,3584,33305,0.4884251613871791,True,scorable
+2023,5415,Computer Systems Design and Related Services,125542,20868,90087,11832,122787,0.1699528451709057,True,scorable
+2023,5416,"Management, Scientific, and Technical Consulting Services",205470,56093,122393,22232,200718,0.2794617323807531,True,scorable
+2023,5417,Scientific Research and Development Services,17496,3052,10004,1071,14127,0.2160402066963969,True,scorable
+2023,5418,"Advertising, Public Relations, and Related Services",34312,10530,19513,3579,33622,0.3131877937065017,True,scorable
+2023,5419,"Other Professional, Scientific, and Technical Services",69462,24673,34816,8478,67967,0.3630144040490238,True,scorable
+2023,5511,Management of Companies and Enterprises,23323,2554,10832,1701,15087,0.1692848147411678,True,scorable
+2023,5611,Office Administrative Services,32263,7508,18249,4291,30048,0.2498668796592119,True,scorable
+2023,5612,Facilities Support Services,1997,351,1174,109,1634,0.2148102815177478,True,scorable
+2023,5613,Employment Services,29957,10049,15903,3047,28999,0.346529190661747,True,scorable
+2023,5614,Business Support Services,19406,7208,8576,2518,18302,0.3938367391541908,True,scorable
+2023,5615,Travel Arrangement and Reservation Services,11131,4520,4536,942,9998,0.4520904180836167,True,scorable
+2023,5616,Investigation and Security Services,21127,2034,16885,1900,20819,0.0976992170613382,True,scorable
+2023,5617,Services to Buildings and Dwellings,213158,39018,145715,27371,212104,0.183956926790631,True,scorable
+2023,5619,Other support services,17801,5428,7941,1741,15110,0.3592322964923891,True,scorable
+2023,5621,Waste Collection,9680,,7086,,,,False,suppressed_NA
+2023,5622,Waste Treatment and Disposal,1479,209,968,,,,False,suppressed_NA
+2023,5629,Remediation and other waste management services,12092,2055,8274,,,,False,suppressed_NA
+2023,6111,Elementary and Secondary Schools,18686,1548,816,586,2950,0.5247457627118645,True,scorable
+2023,6112,Junior Colleges,344,,62,,,,False,suppressed_NA
+2023,6113,"Colleges, Universities, and Professional Schools",2250,,170,,,,False,suppressed_NA
+2023,6114,Business Schools and Computer and Management Training,9534,2998,3948,1085,8031,0.3733034491346034,True,scorable
+2023,6115,Technical and Trade Schools,6847,2079,2504,640,5223,0.3980470993681792,True,scorable
+2023,6116,Other Schools and Instruction,54438,19505,19388,8177,47070,0.4143828340769067,True,scorable
+2023,6117,Educational Support Services,10201,3679,3063,913,7655,0.4806009144350098,True,scorable
+2023,6211,Offices of Physicians,141137,37371,92116,8346,137833,0.2711324573940928,True,scorable
+2023,6212,Offices of Dentists,120052,32066,78871,8138,119075,0.2692924627335712,True,scorable
+2023,6213,Offices of other health practitioners,170949,80055,74061,13600,167716,0.4773247632903241,True,scorable
+2023,6214,Outpatient Care Centers,26715,7662,10915,1910,20487,0.3739932640210865,True,scorable
+2023,6215,Medical and Diagnostic Laboratories,7743,1960,4569,666,7195,0.2724113968033356,True,scorable
+2023,6216,Home Health Care Services,28625,14182,9214,3436,26832,0.5285480023852117,True,scorable
+2023,6219,Other ambulatory health care services,10661,3721,4050,861,8632,0.4310704355885079,True,scorable
+2023,6221,General Medical and Surgical Hospitals,1547,139,325,6,470,0.2957446808510638,True,scorable
+2023,6222,Psychiatric and Substance Abuse Hospitals,261,7,22,,,,False,suppressed_NA
+2023,6223,Specialty (except Psychiatric and Substance Abuse) Hospitals,251,6,,,,,False,suppressed_NA
+2023,6231,Nursing Care Facilities (Skilled Nursing Facilities),11979,2044,6207,1237,9488,0.2154300168634064,True,scorable
+2023,6232,"Residential intellectual and developmental disability, mental health, and substance abuse facilities",12279,3351,3181,1491,8023,0.4176741867131995,True,scorable
+2023,6233,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,18838,6725,6342,3175,16242,0.4140499938431227,True,scorable
+2023,6239,Other Residential Care Facilities,3886,1199,778,,,,False,suppressed_NA
+2023,6241,Individual and Family Services,64938,22215,11489,4141,37845,0.5869996036464527,True,scorable
+2023,6242,"Community Food and Housing, and Emergency and Other Relief Services",10863,,112,,,,False,suppressed_NA
+2023,6243,Vocational Rehabilitation Services,3745,517,589,,,,False,suppressed_NA
+2023,6244,Child Care Services,60837,36558,5389,8514,50461,0.7244802917104298,True,scorable
+2023,7111,Performing arts companies,10211,1237,3975,854,6066,0.2039235080778107,True,scorable
+2023,7112,Spectator Sports,3823,601,2346,510,3457,0.1738501590974833,True,scorable
+2023,7113,"Promoters of Performing Arts, Sports, and Similar Events",8093,1238,2953,803,4994,0.2478974769723668,True,scorable
+2023,7114,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",4662,1396,2784,,,,False,suppressed_NA
+2023,7115,"Independent Artists, Writers, and Performers",39086,12586,21457,4635,38678,0.3254046227829774,True,scorable
+2023,7121,"Museums, Historical Sites, and Similar Institutions",7364,,471,,,,False,suppressed_NA
+2023,7131,Amusement parks and arcades,3209,199,2137,788,3124,0.0637003841229193,True,scorable
+2023,7132,Gambling Industries,1775,,954,,,,False,suppressed_NA
+2023,7139,Other Amusement and Recreation Industries,68373,12200,33988,9989,56177,0.2171707282339747,True,scorable
+2023,7211,Traveler Accommodation,48536,7412,29816,9569,46797,0.1583862213389747,True,scorable
+2023,7212,RV (Recreational Vehicle) Parks and Recreational Camps,6839,1301,2574,1505,5380,0.2418215613382899,True,scorable
+2023,7213,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",1359,,320,,,,False,suppressed_NA
+2023,7223,Special food services,24706,8546,12092,3788,24426,0.3498730860558421,True,scorable
+2023,7224,Drinking Places (Alcoholic Beverages),38930,8635,24284,5274,38193,0.2260885502579006,True,scorable
+2023,7225,Restaurants and Other Eating Places,443043,104811,259999,72514,437324,0.2396644135698017,True,scorable
+2023,8111,Automotive repair and maintenance,140867,10512,108913,20896,140321,0.0749139473065328,True,scorable
+2023,8112,Electronic and Precision Equipment Repair and Maintenance,7282,754,5801,636,7191,0.1048532888332638,True,scorable
+2023,8113,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,21609,1774,16716,2672,21162,0.083829505717796,True,scorable
+2023,8114,Personal and Household Goods Repair and Maintenance,20089,3297,14500,2231,20028,0.164619532654284,True,scorable
+2023,8121,Personal care services,136707,84882,34490,16961,136333,0.6226078792368686,True,scorable
+2023,8122,Death Care Services,12929,1942,7150,1826,10918,0.1778714050192343,True,scorable
+2023,8123,Drycleaning and Laundry Services,23007,5247,12111,5442,22800,0.2301315789473684,True,scorable
+2023,8129,Other personal services,48238,24598,15737,6353,46688,0.5268591501028101,True,scorable
